@@ -1,0 +1,65 @@
+*{
+   margin:0px;
+   padding:0px;
+}
+
+body{
+   background-color:rgb(1, 1, 70);
+   width:100%;
+   height:100vh;
+   display:flex;
+   justify-content:center;
+   align-items:center;
+}
+
+.passwordBox{
+   width:300px;
+   background-color:rgb(109, 40, 174);
+   padding:20px;
+}
+
+.passwordBoxin{
+   display:flex;
+}
+
+.passwordBoxin input{
+   flex-basis:80%;
+   padding-left:5px;
+}
+
+.passwordBoxin button{
+   flex-basis:20%;
+   padding:10px 0px;
+}
+
+.passLength{
+   padding:10px 0px;
+   display:flex;
+   justify-content:space-between;
+}
+
+.passLength input{
+   flex-basis:20%;
+}
+
+.passLength label{
+   flex-basis:80%;
+}
+
+.passLength{
+   display:flex;
+   justify-content:space-between;
+   padding:10px 0px;
+   align-items:center;
+}
+
+.passLength input{
+   width:60px;
+   padding:10px 0px;
+}
+
+.btn{
+   width:100%;
+   padding:10px 0px;
+   background-color:rgb(214, 191, 214);
+}
